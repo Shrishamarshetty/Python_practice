@@ -1,4 +1,7 @@
-#Write a Python program using abstraction to calculate employee salaries. Create an abstract class Employee with a method calculate_salary(). Implement the method in FullTimeEmployee and PartTimeEmployee. Take salary details from the user.
+#Write a Python program using abstraction to calculate employee salaries. 
+#Create an abstract class Employee with a method calculate_salary(). 
+#Implement the method in FullTimeEmployee and PartTimeEmployee.
+#Take salary details from the user.
 
 from abc import ABC, abstractmethod
 class Employee(ABC):
