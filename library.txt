@@ -1,0 +1,28 @@
+What is a Python Library?
+
+A Python library is a collection of pre-written code that contains functions, classes, and modules used to perform specific tasks.
+
+Instead of writing code from scratch, we can use libraries to make programming easier and faster.
+
+Example:
+
+import math
+ 
+print(math.sqrt(25))
+
+Output:
+
+5.0
+
+Here:
+math is a Python module from the standard library.
+sqrt() is a function used to calculate the square root.
+import is used to access the module.
+
+2. Why Do We Use Python Libraries?
+Code reusability: We can reuse existing code.
+Saves time: No need to write everything from scratch.
+Easy development: Makes complex tasks simpler.
+Reduces errors: Many libraries are well-tested.
+Improves productivity: Helps develop applications faster.
+
